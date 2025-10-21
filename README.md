@@ -1,0 +1,1 @@
+# study-of-basic-digital-IC-S-and-verification-of-truth-tables-for-different-logic-gate
